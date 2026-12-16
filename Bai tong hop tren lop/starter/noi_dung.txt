@@ -1,0 +1,23 @@
+Nội dung của trang nhận vé mời. Chép chữ từ đây vào index.html, không đổi câu chữ.
+Các dòng trong ngoặc đơn là ghi chú cho bạn, không đưa vào trang.
+
+Tên trang trên tab: Nhận vé mời Hậu Trường
+
+(Phần đầu trang hiển thị)
+Câu lạc bộ kịch Hậu Trường
+(Thanh điều hướng: hai liên kết "Vở diễn" và "Nhận vé", xem bảng trong đề)
+
+(Nội dung chính)
+Đêm diễn cuối năm: Chiếc Ô Bỏ Quên
+
+Vở diễn
+Vở kịch ngắn 50 phút về một chiếc ô bị bỏ quên ở nhà chờ xe buýt và ba người cùng đi tìm chủ của nó.
+Ngày diễn: thứ Sáu, 18 tháng 12
+Nơi diễn: hội trường tầng 3, nhà B
+
+Nhận vé mời
+Vé miễn phí, mỗi bạn nhận tối đa 2 vé.
+(biểu mẫu nhận vé nằm ở đây, các ô theo bảng trong đề)
+
+(Chân trang)
+Vé gửi qua email trước đêm diễn hai ngày.
